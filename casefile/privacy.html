@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>사건파일 개인정보처리방침</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700;900&family=Noto+Sans+KR:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap');
+
+:root{
+  --bg:#f7f1e3;
+  --surface:#ffffff;
+  --surface-2:#efe6d2;
+  --ink:#1c1710;
+  --dim:#6b5f4d;
+  --red:#a8362d;
+  --red-bright:#b8433b;
+  --amber:#8a6220;
+  --rule:#ddd0b0;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#12151c;
+    --surface:#1b202b;
+    --surface-2:#232a37;
+    --ink:#e9e4d6;
+    --dim:#8a92a3;
+    --red:#e0574c;
+    --red-bright:#e0574c;
+    --amber:#cf9c4a;
+    --rule:#333c4d;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#12151c;
+  --surface:#1b202b;
+  --surface-2:#232a37;
+  --ink:#e9e4d6;
+  --dim:#8a92a3;
+  --red:#e0574c;
+  --red-bright:#e0574c;
+  --amber:#cf9c4a;
+  --rule:#333c4d;
+}
+
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:'Noto Sans KR', -apple-system, 'Apple SD Gothic Neo', sans-serif;
+  line-height:1.75;
+  font-size:15.5px;
+}
+.page{max-width:700px;margin:0 auto;padding:64px 24px 120px;}
+
+.masthead{display:flex;align-items:center;gap:16px;margin-bottom:8px;}
+.seal{
+  width:40px;height:40px;border-radius:50%;flex:none;
+  background:radial-gradient(circle at 35% 30%, var(--red-bright), var(--red) 75%);
+  box-shadow:inset 0 -4px 10px rgba(0,0,0,.35), inset 0 3px 8px rgba(255,255,255,.15);
+  position:relative;
+}
+.seal::after{
+  content:'';position:absolute;left:50%;top:50%;width:16px;height:16px;
+  border:3px solid var(--surface);border-radius:50%;
+  transform:translate(-60%,-60%);
+}
+.eyebrow{font-family:'JetBrains Mono', ui-monospace, monospace;font-size:12px;letter-spacing:2.5px;color:var(--amber);text-transform:uppercase;}
+
+h1{
+  font-family:'Noto Serif KR', 'Apple SD Gothic Neo', serif;
+  font-weight:900;
+  font-size:clamp(28px,5vw,38px);
+  letter-spacing:-.5px;
+  margin:10px 0 6px;
+  text-wrap:balance;
+}
+.meta{font-family:'JetBrains Mono', ui-monospace, monospace;font-size:12.5px;color:var(--dim);margin-bottom:40px;}
+.meta b{color:var(--ink);}
+
+.tldr{
+  background:var(--surface);
+  border:1px solid var(--rule);
+  border-left:4px solid var(--red-bright);
+  border-radius:6px;
+  padding:22px 24px;
+  margin:0 0 48px;
+}
+.tldr .tag{font-family:'JetBrains Mono', ui-monospace, monospace;font-size:11px;letter-spacing:2px;color:var(--red-bright);text-transform:uppercase;margin-bottom:8px;}
+.tldr p{margin:0;font-size:16px;font-weight:500;}
+.tldr p + p{margin-top:10px;font-size:14.5px;font-weight:400;color:var(--dim);}
+
+section{margin:0 0 44px;}
+section h2{
+  font-family:'Noto Serif KR', serif;
+  font-weight:700;
+  font-size:20px;
+  margin:0 0 14px;
+  padding-bottom:10px;
+  border-bottom:1px solid var(--rule);
+  text-wrap:balance;
+}
+section p{margin:0 0 14px;max-width:64ch;}
+section ul{margin:0 0 14px;padding-left:22px;}
+section li{margin:0 0 8px;max-width:60ch;}
+section li::marker{color:var(--red-bright);}
+strong{color:var(--ink);}
+
+.grid-check{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:10px;
+  margin:0 0 14px;
+}
+.grid-check div{
+  background:var(--surface);
+  border:1px solid var(--rule);
+  border-radius:6px;
+  padding:12px 14px;
+  font-size:14px;
+  display:flex;
+  gap:10px;
+  align-items:flex-start;
+}
+.grid-check .no{color:var(--dim);font-family:'JetBrains Mono', monospace;font-size:12px;flex:none;padding-top:2px;}
+
+.contact{
+  background:var(--surface-2);
+  border-radius:6px;
+  padding:22px 24px;
+}
+.contact .label{font-family:'JetBrains Mono', ui-monospace, monospace;font-size:11px;letter-spacing:2px;color:var(--dim);text-transform:uppercase;margin-bottom:6px;}
+.contact a{color:var(--red-bright);font-weight:500;text-decoration:none;border-bottom:1px solid currentColor;}
+
+footer{
+  margin-top:64px;
+  padding-top:20px;
+  border-top:1px dashed var(--rule);
+  font-family:'JetBrains Mono', ui-monospace, monospace;
+  font-size:11.5px;
+  color:var(--dim);
+  line-height:1.9;
+}
+
+.en{
+  margin-top:56px;
+  padding-top:32px;
+  border-top:1px solid var(--rule);
+  color:var(--dim);
+  font-size:13.5px;
+}
+.en h2{
+  font-family:'JetBrains Mono', monospace;
+  font-size:11px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:var(--dim);
+  border:none;
+  padding:0;
+  margin:0 0 12px;
+}
+.en p{max-width:64ch;margin:0 0 10px;}
+
+@media (max-width:520px){
+  .page{padding:44px 18px 90px;}
+}
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="masthead">
+    <div class="seal" aria-hidden="true"></div>
+    <div class="eyebrow">사건파일 · CASE FILE</div>
+  </div>
+  <h1>개인정보처리방침</h1>
+  <div class="meta">시행일: <b>2026년 8월 22일</b> · 앱 버전 1.0 이상에 적용</div>
+
+  <div class="tldr">
+    <div class="tag">요약</div>
+    <p>사건파일은 이용자의 개인정보를 수집하지 않습니다.</p>
+    <p>회원가입도, 서버 전송도 없습니다. 게임 진행상황은 오직 이 기기 안에만 저장됩니다.</p>
+  </div>
+
+  <section>
+    <h2>1. 수집하는 정보</h2>
+    <p>사건파일은 이름, 이메일, 전화번호, 위치, 사진, 연락처 등 <strong>어떤 개인 식별 정보도 수집하지 않습니다.</strong> 회원가입이나 로그인 절차 자체가 없습니다.</p>
+    <p>앱은 다음 정보만 <strong>이용자의 기기 안에</strong> 저장합니다. 이 정보는 앱 밖으로 전송되지 않습니다.</p>
+    <div class="grid-check">
+      <div><span class="no">01</span><span>해결한 사건 목록과 별점</span></div>
+      <div><span class="no">02</span><span>진행 중인 사건의 STEP 진행상황 (이어하기용)</span></div>
+    </div>
+    <p>이 데이터는 기기의 로컬 저장소(브라우저 localStorage 또는 이에 준하는 앱 내부 저장소)에만 기록되며, 사건파일을 서비스하는 그 누구도 이 데이터에 접근할 수 없습니다.</p>
+  </section>
+
+  <section>
+    <h2>2. 제3자 서비스 · 광고 · 추적</h2>
+    <p>사건파일은 광고 SDK, 분석(애널리틱스) 도구, 크래시 리포팅 서비스, 소셜 로그인, 결제 모듈 등 <strong>어떠한 제3자 서비스도 포함하고 있지 않습니다.</strong> 따라서 이용자의 행동을 추적하거나 광고 목적으로 데이터를 공유하는 일이 없습니다.</p>
+    <p>추후 버전에서 광고나 인앱결제 등을 추가하게 되면, 그 기능이 이용자에게 제공되기 전에 이 방침을 갱신하여 어떤 정보가 어떤 목적으로 쓰이는지 명확히 밝히겠습니다.</p>
+  </section>
+
+  <section>
+    <h2>3. 기기 권한</h2>
+    <p>사건파일은 카메라, 마이크, 위치, 연락처, 사진첩 등 <strong>어떤 기기 권한도 요청하지 않습니다.</strong> 오프라인에서도 완전히 동작하도록 만들어졌습니다.</p>
+  </section>
+
+  <section>
+    <h2>4. 아동의 개인정보보호</h2>
+    <p>사건파일은 특정 연령층을 겨냥해 개인정보를 수집하는 서비스가 아니며, 위 1항에서 설명한 대로 애초에 누구로부터도 개인정보를 수집하지 않습니다. 만 13세 미만 아동을 포함해 모든 연령의 이용자에게 동일하게 적용됩니다.</p>
+  </section>
+
+  <section>
+    <h2>5. 데이터 보관과 삭제</h2>
+    <p>모든 진행상황 데이터는 기기 안에만 있으므로:</p>
+    <ul>
+      <li>앱 안의 <strong>설정(⚙) → 진행상황 초기화</strong>로 언제든 직접 지울 수 있습니다.</li>
+      <li>앱을 기기에서 삭제하면 관련 데이터도 함께 사라집니다.</li>
+      <li>서버에 별도로 보관되는 사본이 없으므로, 저희에게 별도로 삭제를 요청하실 필요가 없습니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. 방침 변경</h2>
+    <p>이 방침이 바뀌면 이 페이지의 시행일을 갱신하고 새 내용을 반영합니다. 앱이 수집하는 정보의 범위가 넓어지는 변경이 있을 경우, 다음 업데이트를 통해 이용자에게 알립니다.</p>
+  </section>
+
+  <div class="contact">
+    <div class="label">문의</div>
+    <p style="margin:0 0 10px;">개인정보처리방침에 대해 궁금한 점이 있으시면 아래로 연락해 주세요.</p>
+    <a href="mailto:shopboost.dev@gmail.com">shopboost.dev@gmail.com</a>
+  </div>
+
+  <div class="en">
+    <h2>English summary</h2>
+    <p><strong>사건파일 (Case File)</strong> does not collect any personally identifiable information. There is no account system and no data is transmitted to any server. The app stores only local gameplay progress (solved cases, star ratings, and in-progress step state) on the device itself, using local storage. This data is never sent off the device.</p>
+    <p>The app contains no third-party advertising, analytics, or tracking SDKs, and requests no device permissions (camera, location, contacts, etc.). It is designed to work fully offline.</p>
+  </div>
+
+  <footer>
+    사건파일 — 추리게임
+  </footer>
+
+</div>
+</body>
+</html>
